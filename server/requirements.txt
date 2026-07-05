@@ -1,0 +1,6 @@
+flask==3.0.*
+flask-cors==5.0.*
+psycopg2-binary==2.9.*
+gunicorn==23.*
+requests>=2.31
+openpyxl>=3.1
